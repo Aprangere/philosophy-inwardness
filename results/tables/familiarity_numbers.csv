@@ -1,0 +1,15 @@
+quantity,value
+distinct real names scored for familiarity,80934
+real individuals with familiarity 1,5711
+real individuals with familiarity 2,61742
+real individuals with familiarity 3,8833
+real individuals with familiarity 4,5258
+real individuals with familiarity 5,17
+invented-name rows,60
+invented names (distinct),59
+invented names with familiarity 1,20
+invented names with familiarity 2,39
+people in the five works,2313
+with an entry but not retained,356
+"of these, impact year before 1700 (%)",93
+"rho familiarity, sitelinks (all individuals)",0.369

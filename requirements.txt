@@ -1,0 +1,22 @@
+# Python 3.11. Install with:  pip install -r requirements.txt
+# --- analysis/ and run_all.py (versions used for the paper; ppi-python must be 0.2.3)
+pandas==2.2.2
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+patsy>=1.0
+statsmodels>=0.14
+openpyxl>=3.1
+ppi-python==0.2.3
+matplotlib==3.9.0
+pillow>=10.0
+# --- pipeline/ only (rebuilding the data: model calls, with keys in .env, and web downloads)
+openai>=2.0
+anthropic>=0.100
+mistralai>=2.0
+python-dotenv>=1.0
+requests>=2.31
+PyMuPDF>=1.24
+pytesseract>=0.3
+torch>=2.0                # step embed-bge
+sentence-transformers>=3.0

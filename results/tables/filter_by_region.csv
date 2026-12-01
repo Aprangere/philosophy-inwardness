@@ -1,0 +1,11 @@
+macro_region,n_raw_query,mean_score_knowledge,pct_score1_unknown,pct_pass_filter
+Western Europe,47547,2.14,7.9,5.8
+Eastern Europe,15131,2.04,7.4,2.2
+North America,8199,2.47,3.0,17.4
+Asia,5089,2.18,6.7,6.4
+Middle-East and Africa (MENA),2661,2.24,4.6,6.6
+Latin America,1634,2.27,4.2,6.2
+Sub-Saharan Africa,595,2.23,6.6,7.9
+Oceania,469,2.38,4.9,14.5
+Ancient Mediterranean,191,2.63,0.5,15.7
+Middle-East and Africa (MENA) (mixed),42,2.57,2.4,11.9

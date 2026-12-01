@@ -1,0 +1,11 @@
+author,book,scored_passages,mean,n_for_error_below_0_3,p95_error_n50,p95_error_n100,p95_error_n150,p95_error_n200
+Aristotle,The Categories,53,2.04,10,0.04,,,
+Benedetto Croce,Aesthetic as Science of Expression and General Linguistic,391,5.31,60,0.31,0.21,0.17,0.13
+John Dewey,Essays in Experimental Logic,437,5.14,60,0.32,0.21,0.16,0.13
+John Henry Newman,An Essay in Aid of a Grammar of Assent,510,3.22,90,0.4,0.28,0.21,0.16
+Leo Tolstoy,The Kingdom of God is Within You; What is Art?,733,3.8,120,0.48,0.33,0.26,0.22
+Philipp Melanchthon,The Apology of the Augsburg Confession,422,2.3,60,0.3,0.2,0.15,0.12
+Plato,The Republic of Plato,910,2.37,40,0.25,0.17,0.13,0.12
+Thomas Browne,"The Works of Sir Thomas Browne, Volume 2",446,2.28,40,0.24,0.14,0.11,0.09
+Thomas Carlyle,"Past and Present Thomas Carlyle's Collected Works, Vol. XIII.",417,3.08,90,0.38,0.26,0.19,0.16
+Thomas Henry Huxley,On the Reception of the 'Origin of Species',36,3.69,30,,,,

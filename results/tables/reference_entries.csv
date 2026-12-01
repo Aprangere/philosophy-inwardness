@@ -1,0 +1,11 @@
+group,n,n_retained,pct_retained
+no entry in any of the five works,80652,4722,5.9
+entry in at least one work,909,553,60.8
+entry in SEP,413,347,84.0
+entry in IEP,252,213,84.5
+entry in Renaissance,307,126,41.0
+entry in Medieval,178,86,48.3
+entry in Islamic,40,22,55.0
+entry in SEP or IEP,529,429,81.1
+"with entry, impact year before 1700",619,289,46.7
+"with entry, impact year 1700 or later",290,264,91.0

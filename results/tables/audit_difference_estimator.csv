@@ -1,0 +1,7 @@
+quantity,value,note
+unlabeled_N,4412.0,corpus minus audited authors
+classical_slope,0.0144,"text score only, n=346, SE=0.0022, CI [0.010,0.019], p=0.0000"
+imputation_slope,0.0307,"LLM only, N=4412, SE=0.0014, CI [0.028,0.033]"
+rectifier_slope,0.0051,"audit n=346, SE=0.0039, p=0.1897"
+ppi_slope,0.0256,"SE=0.0041, CI [0.018,0.034], p=5.81e-10"
+ci_width_ratio,0.544,classical width / PPI width

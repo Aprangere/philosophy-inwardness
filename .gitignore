@@ -1,0 +1,22 @@
+# secrets and local tools
+.env
+.claude/
+.Rproj.user/
+.Rhistory
+.RData
+.RDataTmp*
+__pycache__/
+Rplots.pdf
+
+# data: distributed as a separate archive (see README.md)
+data/*
+!data/README.md
+# intermediate files rebuilt by run_all.py (the clean name-only sample is kept)
+results/derived/*
+!results/derived/clean_sample.xlsx
+# outputs of the pipeline/ scripts
+rebuild/
+
+# outputs of the pipeline scripts
+*.jsonl
+*.db

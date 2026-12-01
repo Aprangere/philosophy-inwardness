@@ -1,0 +1,19 @@
+quantity,value,note
+corpus_N,4758,"thinkers with a name-only score"
+audit_n,346,"authors with a text score"
+corpus_standardized_beta,0.3085,"N=4758, p=1.80e-105"
+corpus_slope_per_decade,0.0291,"score points per decade, CI [0.027, 0.032]"
+observed_rho,0.596,"Spearman, n=346 authors"
+intrinsic_rho_star,0.131,"beta=0.309, N=4758, MC=12000"
+required_observed_rho,0.219,"Fisher-inflated for n=346, one-sided 95%"
+procedure_A_verdict,PASS,observed vs required
+gamma_hat_points_per_sd_year,0.0957,"CI [-0.0476, 0.2390], p=0.190, n=346"
+gamma_hat_std,0.0603,"outcome-SD units, CI [-0.0300, 0.1506]"
+audit_disagreement_sd,0.854,in SD of the outcome
+gamma_fatal,0.0285,"N=4758, FP=50%, MC=12000"
+gamma_ratio,2.119,|gamma_hat| / gamma_fatal
+audit_detection_power,0.092,"n=346, gamma_fatal at N=4758, empirical disagreement SD"
+min_audit_n,7068,power 0.8 for gamma_fatal at N=4758
+gamma_ci_bound,0.1506,largest |gamma| compatible with the audit CI; 5.3x gamma_fatal
+text_only_slope_per_decade,0.0144,"n=346, CI [0.010, 0.019], p=0.0000"
+llm_slope_per_decade_audit_subset,0.0195,"n=346, CI [0.010, 0.029], p=0.0000"

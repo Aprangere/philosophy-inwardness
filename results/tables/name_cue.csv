@@ -1,0 +1,5 @@
+x,y,rho,p,n
+inwardness_4o_shuffled,inwardness_4o_noname,0.747,1.3e-17,92
+inwardness_4o_shuffled,wrong_nameonly,0.194,0.068,89
+inwardness_4o_name,nameonly,0.394,0.0001,92
+inwardness_4o_noname,nameonly,0.275,0.0069,95

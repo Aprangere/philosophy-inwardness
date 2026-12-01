@@ -1,0 +1,7 @@
+model,pair,auc,authors
+bge,D0,0.907,30
+bge,Mmax,0.822,30
+bge,P0,0.911,30
+openai,D0,0.956,30
+openai,Mmax,0.978,30
+openai,P0,0.964,30

@@ -1,0 +1,31 @@
+topic,quantity,value
+cleaning,raw: thinkers,5226
+cleaning,raw: with inwardness score,5045
+cleaning,raw: main model,4887
+cleaning,clean: thinkers,5086
+cleaning,clean: with inwardness score,4915
+cleaning,clean: main model,4758
+cleaning,review decisions,"{'substitution: drop': 122, 'right person, metadata error: keep': 53, 'uncertain': 3, 'no score': 1}"
+cleaning,substitutions: namesake already in sample,55
+cleaning,substitutions: impact year after 1900,68
+cleaning,verification answers,"{'YES': 4908, 'NO': 179, 'UNSURE': 121}"
+cleaning,positive controls detected,36 / 40
+cleaning,excluded database entries / names,189 / 140
+matching,thinkers matched by wikidata,370
+matching,thinkers matched by wikipedia,26
+matching,thinkers matched by name_year,16
+matching,matched thinkers / books,412 / 1961
+matching,authors with texts / years,400 / -544 to 1965
+agreement,passages / scored / authors,71236 / 65046 / 399
+agreement,share of passages naming the author,0.0424
+agreement,"rho name-only vs passage mean, authors with >= 50 passages","0.603 (n = 377, p = 9.9e-39)"
+agreement,"rho name-only vs passage mean, all authors","0.613 (n = 395, p = 4.8e-42)"
+agreement,"rho name-only vs passage mean, passages naming the author removed, >= 50","0.600 (n = 375, p = 4.7e-38)"
+matching,authors with fewer than 50 scored passages,20
+matching,authors with 50 scored passages but no name-only score,2
+agreement,SD text / name-only; range of passage means,0.819 / 1.686; 1.54 to 5.34
+passages,pilot authors / with a name-only score,100 / 97
+embeddings,books / passages / undated books,2737 / 718796 / 225
+embeddings,primary window books / authors / passages,2129 / 1247 / 538961
+composition,clean sample: share impact year > 1800 (scored),0.8264
+composition,main model: share after 1950,0.5559

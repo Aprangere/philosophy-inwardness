@@ -1,0 +1,5 @@
+dimension,pair,n,pearson_r,spearman_rho,pct_exact,pct_within1
+Inwardness,GPT-4o vs Haiku,251,0.703,0.711,47.8,78.9
+Inwardness,GPT-4o vs Mistral,289,0.754,0.769,51.2,77.9
+Inwardness,Haiku vs Mistral,251,0.713,0.732,60.2,79.7
+Ambiguity,GPT-4o vs Haiku,277,0.685,0.659,49.1,79.1
